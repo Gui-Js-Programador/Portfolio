@@ -1,0 +1,30 @@
+body{
+    font-family: Arial; /* comentario css*/
+    background-color: rgba(103, 102, 148, 0);
+}
+ 
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+nav{
+    
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 10px; 
+}
+
+.hero img {
+    width: 250px;
+    border-radius: 50%;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
